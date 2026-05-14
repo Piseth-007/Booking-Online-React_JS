@@ -109,7 +109,6 @@ const Navbar = () => {
               About Us
             </NavLink>
 
-            {/* Mobile Icons */}
             <div className="flex items-center gap-4 text-[#0B3B75]">
               <Globe className="w-5 h-5" />
               <RefreshCw className="w-5 h-5" />
